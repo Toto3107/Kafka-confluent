@@ -1,0 +1,19 @@
+# Python venv
+venv/
+.env/
+
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Local config
+*.log
+
+# VS Code / IDE stuff
+.vscode/
+.idea/
+
+# Kafka data from Docker named/bind volumes (if you ever bind to local dirs)
+kafka-data/
+kafka-logs/
